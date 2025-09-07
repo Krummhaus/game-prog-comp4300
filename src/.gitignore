@@ -1,0 +1,12 @@
+build_linux/
+build_win32/
+*.o
+*.out
+*.exe
+*.obj
+*.lib
+*.dll
+*.so
+*.a
+*.gch
+*.pch
