@@ -1,0 +1,15 @@
+* Game Programming
+by Memorial University - Computer Science 4300 - Fall 2024
+Intro to Game Programming
+Professor: David Churchill 
+https://www.youtube.com/watch?v=Eoq12SNaWI8&list=PL_xRyXins84_Sq7yZkxGP_MgYAH-Zo8Uu
+
+Trying as a hobby to uderstand game-dev and ui & grpahic rendering. Alos grab some cpp skill along the way. Will try develop crossplatfor, Win/Linux.
+
+Making it all in Emacs. So building on Win with ~build.bat~ and Linux with ~Makefile~
+
+** Usefull
+#+begin_src cmd
+REM creates new file like linux 'touch'
+type nul > new_file.txt
+#+end_src
